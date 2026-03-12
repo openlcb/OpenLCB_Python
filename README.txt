@@ -1,3 +1,9 @@
+NOTICE: You might notice this repo hasn't been updated in a while.
+Going forward, Bob Jacobsen's openlcb module is likely
+the most updated and publicly-usable implementation for Python:
+
+https://github.com/bobjacobsen/python-openlcb
+
 
 For serial port access from Python, see:
 
@@ -66,4 +72,5 @@ Authors include:
     Tim Hatch <tim@nratonpass.com>
     Bob Jacobsen jacobsen@mac.com
     Jim Kueneman <jimkueneman@yahoo.com>
+
 
